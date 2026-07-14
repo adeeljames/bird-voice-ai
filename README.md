@@ -143,7 +143,7 @@ The app will start a local Gradio server (default: `http://localhost:7860`).
 
 ## 🔁 Reproducing Training
 
-The complete training pipeline — data collection, preprocessing, augmentation, YAMNet feature extraction, model training, evaluation, and export — is documented step by step in [`notebooks/bird_voice_classifier.ipynb`](notebooks/bird_voice_classifier.ipynb). It was originally run on Google Colab with a T4 GPU.
+The complete training pipeline — data collection, preprocessing, augmentation, YAMNet feature extraction, model training, evaluation, and export — is documented step by step in bird_voice_classifier_runned_notebook.ipynb. 
 
 ---
 
