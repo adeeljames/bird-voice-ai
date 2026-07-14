@@ -1,0 +1,32 @@
+{
+  "birds": [
+    "crow",
+    "hen",
+    "pigeon",
+    "sparrow",
+    "eagle",
+    "owl",
+    "parrot",
+    "duck",
+    "cuckoo",
+    "peacock"
+  ],
+  "label_map": {
+    "crow": 0,
+    "hen": 1,
+    "pigeon": 2,
+    "sparrow": 3,
+    "eagle": 4,
+    "owl": 5,
+    "parrot": 6,
+    "duck": 7,
+    "cuckoo": 8,
+    "peacock": 9
+  },
+  "num_classes": 10,
+  "sample_rate": 16000,
+  "duration": 5.0,
+  "author": "Muhammad Adeel",
+  "linkedin": "https://www.linkedin.com/in/muhammadadeelai/",
+  "github_handle": "@muhammadadeelai"
+}
